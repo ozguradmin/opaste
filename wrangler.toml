@@ -1,0 +1,12 @@
+name = "ozgurpaste"
+main = "src/index.js"
+compatibility_date = "2026-06-05"
+
+[[kv_namespaces]]
+binding = "PASTE_KV"
+id = "703b74dbd3e04c3eaad5c44de750ccd7"
+
+# [[routes]]
+# pattern = "paste.ozgurguler.tech"
+# zone_id = "c883db75bbc6cfd6006b539b56f9b099"
+# custom_domain = true
