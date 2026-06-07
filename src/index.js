@@ -175,7 +175,14 @@ function getIndexHTML(origin) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OPaste | Minimal Code Sharing</title>
+    <title>OPaste | Minimal Code Sharing & Pastebin for Developers and AI Agents</title>
+    <meta name="description" content="OPaste is an ultra-fast, zero-bloat, secure code sharing and pastebin service. Built on Cloudflare Workers for instant edge execution. Perfect for terminal pipelines and AI agents.">
+    <meta name="keywords" content="pastebin, paste, code share, share code, developer tools, cloudflare workers, secure paste, no tracking pastebin, minimal pastebin, ai agent pastebin">
+    <!-- OpenGraph Metadata -->
+    <meta property="og:title" content="OPaste | Minimal Code Sharing & Pastebin">
+    <meta property="og:description" content="The ultra-fast, developer-first pastebin with zero trackers. Perfect for terminal pipelines, custom scripts, and autonomous AI agents.">
+    <meta property="og:url" content="https://paste.ozgurguler.tech">
+    <meta property="og:type" content="website">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -353,7 +360,12 @@ function getWebHTML(paste, origin) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>${paste.title} | OPaste</title>
+    <title>${paste.title} | OPaste — Secure Code Sharing</title>
+    <meta name="description" content="View shared snippet '${paste.title}' on OPaste. High-performance, zero-tracker, secure code hosting at the Cloudflare Edge.">
+    <!-- OpenGraph Metadata -->
+    <meta property="og:title" content="${paste.title} | OPaste">
+    <meta property="og:description" content="View this secure code snippet shared via OPaste. Sub-10ms response times at the edge.">
+    <meta property="og:type" content="article">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
